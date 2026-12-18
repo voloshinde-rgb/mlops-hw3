@@ -31,9 +31,9 @@ bash gpu.sh
 
 Проверить, где выполняется модель, можно командой 
 
-'''bash
+```bash
 docker compose -p nimbus --profile gpu exec ollama ollama ps
-'''
+```
 
 
 
