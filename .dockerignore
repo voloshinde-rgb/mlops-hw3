@@ -17,3 +17,5 @@ demo.json.tmp
 data/cases_dev.jsonl
 data/cases_eval.jsonl
 data/demo.jsonl
+
+runs/

@@ -6,7 +6,8 @@ archive = root.parent / "NimbusDesk-review.zip"
 with ZipFile(archive, "w", ZIP_DEFLATED) as out:
     for pattern in ("*.py", "*.sql", "config.json", "*.yaml", "Dockerfile", "requirements.*",
                     "README.md", "*.sh", "Start.cmd", ".dockerignore", ".gitignore",
-                    "linux/*.py", "data/*.json*", "reports/*.md", "reports/local-*.txt", "reports/local-demo.json", "reports/before-demo.json", "reports/pre-rag-demo.json"):
+                    "linux/*.py", "experiments/*.py", "experiments/*.sh", "experiments/*.yaml",
+                    "experiments/*.md", "reports/experiment/*.json*", "data/*.json*", "reports/*.md", "reports/local-*.txt", "reports/local-demo.json", "reports/before-demo.json", "reports/pre-rag-demo.json"):
         for path in sorted(root.glob(pattern)):
             out.write(path, path.relative_to(root.parent))
 with ZipFile(archive) as check:

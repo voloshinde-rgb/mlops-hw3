@@ -7,6 +7,14 @@ from fastapi import Header, HTTPException
 from pydantic import BaseModel, ConfigDict, Field
 
 C = json.loads(Path("config.json").read_text())
+EXPERIMENT = os.getenv("EXPERIMENT", "")
+if EXPERIMENT not in ("", "baseline", "candidate"):
+    raise ValueError("Unknown experiment")
+if EXPERIMENT == "candidate":
+    C["answer"] = C["answer"].replace(
+        "Статус описывает только работу указанного сервиса.",
+        "Для вопроса о сбое прямым ответом является факт get_service_status о запрошенном сервисе, в том числе когда сервис работает штатно.",
+    )
 S = json.loads(Path("data/service_state.json").read_text())
 MOCK = os.getenv("MODE") == "mock"
 URL = os.getenv("OLLAMA_URL", "http://localhost:11434")
@@ -17,6 +25,7 @@ VERSION = hashlib.sha256(
         if p.suffix in (".py", ".sql", ".json")
     )
     + b"".join(p.read_bytes() for p in sorted(Path("data").glob("*")))
+    + EXPERIMENT.encode()
 ).hexdigest()[:16]
 
 

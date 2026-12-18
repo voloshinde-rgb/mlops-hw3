@@ -38,3 +38,5 @@ env/
 *.temp
 *.swp
 *~
+
+/runs/

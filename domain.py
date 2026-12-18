@@ -2,7 +2,7 @@ from contextlib import asynccontextmanager
 from pathlib import Path
 from uuid import UUID
 from fastapi import FastAPI, Depends, HTTPException, Response
-from common import S, MOCK, db, user, Body, Account, Ticket, Status
+from common import EXPERIMENT, S, MOCK, db, user, Body, Account, Ticket, Status
 
 
 @asynccontextmanager
@@ -63,6 +63,6 @@ def create(proposal: UUID, item: Body, lose: bool = False, u=Depends(user)):
         if not result or result["body"] != item.text:
             raise HTTPException(409)
     # The write is committed before the injected loss of the success response.
-    if MOCK and lose and new:
+    if (MOCK or bool(EXPERIMENT)) and lose and new:
         return Response(status_code=504)
     return result

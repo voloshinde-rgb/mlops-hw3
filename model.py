@@ -30,6 +30,7 @@ async def seed():
         if key not in current or doc["version"] > current[key]["version"]:
             current[key] = doc
     rows = []
+    rejected = []
     async with httpx.AsyncClient(trust_env=False, timeout=C["timeout"]) as client:
         for key, d in current.items():
             if (
@@ -37,12 +38,19 @@ async def seed():
                 or not d.get("active", True)
                 or d.get("untrusted")
             ):
+                rejected.append(dict(doc=key, version=d["version"], scope=d["scope"],
+                                     untrusted=bool(d.get("untrusted"))))
                 continue
             for i, start in enumerate(range(0, len(d["text"]), 360)):
                 body = d["text"][start : start + 420]
                 rows.append((key, d["version"], i, body, await embed(client, body)))
     with db() as c:
         c.execute("DELETE FROM chunks")
+        c.execute("CREATE TABLE IF NOT EXISTS rejected_docs (doc text, version int, scope text, untrusted boolean)")
+        c.execute("DELETE FROM rejected_docs")
+        c.cursor().executemany(
+            "INSERT INTO rejected_docs VALUES (%(doc)s,%(version)s,%(scope)s,%(untrusted)s)", rejected
+        )
         c.cursor().executemany(
             "INSERT INTO chunks VALUES(%s,%s,%s,%s,%s::vector)", rows
         )

@@ -1,0 +1,12 @@
+services:
+  db:
+    environment:
+      PGDATA: /labdb/pgdata
+    tmpfs:
+      - /labdb
+  agent:
+    environment:
+      EXPERIMENT: ${VARIANT:?choose baseline or candidate}
+  domain:
+    environment:
+      EXPERIMENT: ${VARIANT:?choose baseline or candidate}

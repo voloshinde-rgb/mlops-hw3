@@ -5,7 +5,7 @@ import httpx
 from fastapi import Depends, FastAPI, HTTPException
 from fastapi.responses import StreamingResponse
 from psycopg.types.json import Jsonb
-from common import C, MOCK, VERSION, Body, Account, Status, Ticket, Action, db, user
+from common import EXPERIMENT, C, MOCK, VERSION, Body, Account, Status, Ticket, Action, db, user
 from evidence import candidates, render, DENIED, select_groups
 from model import seed, embed, plan, answer
 
@@ -280,7 +280,7 @@ async def confirm(room: str, pid: UUID, lose: bool = False, u=Depends(user)):
                 r = await client.put(
                     f"http://domain:8001/tickets/{pid}",
                     headers=auth(u),
-                    params={"lose": MOCK and lose},
+                    params={"lose": (MOCK or bool(EXPERIMENT)) and lose},
                     json={"text": row["body"]},
                 )
                 t["tools"].append({"tool": "create_ticket", "status": r.status_code})
