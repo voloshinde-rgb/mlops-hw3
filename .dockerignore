@@ -1,0 +1,18 @@
+.env
+.git
+reports
+__pycache__
+.pytest_cache
+
+demo.json
+
+.ruff_cache
+
+.venv/
+.cache/
+
+demo.json.tmp
+
+# Сценарии для проверки вне контейнера
+data/cases_dev.jsonl
+data/cases_eval.jsonl

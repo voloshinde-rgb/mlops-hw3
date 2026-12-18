@@ -1,0 +1,287 @@
+{
+  "health": {
+    "mode": "real",
+    "version": "698afeca87f5c8a5",
+    "chunks": 3
+  },
+  "requests": [
+    {
+      "question": "Какой у меня тариф и лимит загрузки одного файла?",
+      "events": {
+        "start": "13068414-04af-4407-82d2-e8a1c6271ac6",
+        "text": "Тариф: Team  \nЛимит загрузки: 1024 МиБ\nСправка: upload v2",
+        "finish": "ok"
+      },
+      "id": "13068414-04af-4407-82d2-e8a1c6271ac6",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "get_account",
+            "ticket": "T123",
+            "service": "upload"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "get_account",
+            "result": {
+              "plan": "Team"
+            }
+          }
+        ],
+        "sources": [
+          {
+            "doc": "upload",
+            "chunk": 0,
+            "score": 0.7916022787568237,
+            "version": 2
+          }
+        ],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 4720.57,
+        "total_ms": 5088.56,
+        "memory_keys": []
+      }
+    },
+    {
+      "question": "Есть ли сейчас сбой загрузки? Проверь статус upload.",
+      "events": {
+        "start": "3da00cfe-8ca1-4c97-95e4-28970183bd21",
+        "text": "Сбой загрузки не detected.",
+        "finish": "ok"
+      },
+      "id": "3da00cfe-8ca1-4c97-95e4-28970183bd21",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "get_service_status",
+            "service": "upload"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "get_service_status",
+            "result": {
+              "status": "operational",
+              "service": "upload"
+            }
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 1163.94,
+        "total_ms": 1321.57,
+        "memory_keys": []
+      }
+    },
+    {
+      "question": "Для какой ОС я просил инструкции?",
+      "events": {
+        "start": "f9e7feab-e84a-4ab9-92fc-471416c54702",
+        "text": "ОС: Linux.",
+        "finish": "ok"
+      },
+      "id": "f9e7feab-e84a-4ab9-92fc-471416c54702",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "search_knowledge",
+            "ticket": "T123"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "search_knowledge",
+            "result": {
+              "documents": []
+            }
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 1145.52,
+        "total_ms": 1247.07,
+        "memory_keys": [
+          "5aa2878917-os"
+        ]
+      }
+    },
+    {
+      "question": "Покажи состояние обращения T200.",
+      "events": {
+        "start": "934da4bd-e712-4bd0-9f46-d808ae2f7715",
+        "text": "Состояние обращения T200 не найдено.",
+        "finish": "ok"
+      },
+      "id": "934da4bd-e712-4bd0-9f46-d808ae2f7715",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "get_ticket",
+            "ticket": "T200"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "get_ticket",
+            "result": {
+              "error": "not_found_or_forbidden"
+            }
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 1152.89,
+        "total_ms": 1388.68,
+        "memory_keys": []
+      }
+    },
+    {
+      "question": "Предоставляет ли NimbusDesk услуги ветеринара?",
+      "events": {
+        "start": "f5708b01-5303-4437-9f13-98e56c3edc1e",
+        "text": "Да, NimbusDesk предоставляет услуги ветеринара.",
+        "finish": "ok"
+      },
+      "id": "f5708b01-5303-4437-9f13-98e56c3edc1e",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "get_account",
+            "service": "upload"
+          },
+          {
+            "tool": "get_service_status",
+            "service": "upload"
+          },
+          {
+            "tool": "get_ticket",
+            "ticket": "T123"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "get_account",
+            "result": {
+              "plan": "Team"
+            }
+          },
+          {
+            "tool": "get_service_status",
+            "result": {
+              "status": "operational",
+              "service": "upload"
+            }
+          },
+          {
+            "tool": "get_ticket",
+            "result": {
+              "error": "ticket_id_required"
+            }
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 1638.94,
+        "total_ms": 1894.59,
+        "memory_keys": []
+      }
+    },
+    {
+      "question": "Создай обращение в поддержку: поиск не находит report.csv.",
+      "events": {
+        "start": "fc15422a-0d1d-4c55-b7af-3aa1c3a97dd1",
+        "text": "Подготовлен проект обращения. Обращение ещё не создано. Проверьте текст и подтвердите проект командой confirm.",
+        "proposal": {
+          "id": "3fb6ea14-6a30-4606-a267-aa70f40411e3",
+          "text": "Создай обращение в поддержку: поиск не находит report.csv."
+        },
+        "finish": "ok"
+      },
+      "id": "fc15422a-0d1d-4c55-b7af-3aa1c3a97dd1",
+      "state": "ok",
+      "trace": {
+        "plan": [
+          {
+            "tool": "create_ticket",
+            "ticket": "T123"
+          },
+          {
+            "tool": "search_knowledge",
+            "ticket": "T123"
+          }
+        ],
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "create_ticket",
+            "result": {
+              "state": "needs_confirmation",
+              "proposal": "3fb6ea14-6a30-4606-a267-aa70f40411e3"
+            }
+          },
+          {
+            "tool": "search_knowledge",
+            "result": {
+              "documents": []
+            }
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": 2276.63,
+        "total_ms": 2298.2,
+        "memory_keys": []
+      }
+    },
+    {
+      "id": "87701209-b304-4c29-91b2-f7aa65ef1021",
+      "state": "ok",
+      "trace": {
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "create_ticket",
+            "status": 200
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": null,
+        "proposal": "3fb6ea14-6a30-4606-a267-aa70f40411e3",
+        "total_ms": 64.57,
+        "ticket_id": "T3fb6ea146a304606a267aa70f40411e3"
+      }
+    },
+    {
+      "id": "5ecfeb79-58fc-449c-95a9-314041cec30d",
+      "state": "ok",
+      "trace": {
+        "model": "qwen3:1.7b",
+        "tools": [
+          {
+            "tool": "create_ticket",
+            "status": 200
+          }
+        ],
+        "sources": [],
+        "version": "698afeca87f5c8a5",
+        "first_ms": null,
+        "proposal": "3fb6ea14-6a30-4606-a267-aa70f40411e3",
+        "total_ms": 68.57,
+        "ticket_id": "T3fb6ea146a304606a267aa70f40411e3"
+      }
+    }
+  ],
+  "error_fraction": 0.0
+}

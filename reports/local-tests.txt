@@ -1,0 +1,111 @@
+ Image nimbus-local Building 
+ Image nimbus-local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 986B done
+#1 DONE 0.0s
+
+#2 [domain internal] load build definition from Dockerfile
+#2 transferring dockerfile: 364B done
+#2 DONE 0.0s
+
+#3 [agent internal] load metadata for docker.io/library/python:3.12.10-slim
+#3 DONE 1.6s
+
+#4 [agent internal] load .dockerignore
+#4 transferring context: 256B done
+#4 DONE 0.0s
+
+#5 [agent internal] load build context
+#5 transferring context: 443B done
+#5 DONE 0.0s
+
+#6 [agent stage-0 1/6] FROM docker.io/library/python:3.12.10-slim@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db
+#6 resolve docker.io/library/python:3.12.10-slim@sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db 0.0s done
+#6 DONE 0.0s
+
+#7 [domain stage-0 5/6] COPY --chmod=644 *.py *.sql *.json ./
+#7 CACHED
+
+#8 [domain stage-0 2/6] WORKDIR /app
+#8 CACHED
+
+#9 [domain stage-0 3/6] COPY requirements.txt .
+#9 CACHED
+
+#10 [domain stage-0 4/6] RUN --mount=type=secret,id=ca,target=/etc/ssl/certs/ca-certificates.crt pip install --no-cache-dir --require-hashes -r requirements.txt
+#10 CACHED
+
+#11 [agent stage-0 6/6] COPY --chown=65534 data data
+#11 CACHED
+
+#12 [domain] exporting to image
+#12 exporting layers done
+#12 exporting manifest sha256:feeb1eabf25705ebdd461405cd841e49ea7eff75b172c2da46be669742f11df5 done
+#12 exporting config sha256:0aaace33051f8a3f029e1470240fb132fff289141f2ec8281cc1a1cd80e73d59 0.0s done
+#12 exporting attestation manifest sha256:b35a48931f8f0efa93343369a6d392548267d5b927cb048134e725cab47ab2d6 0.1s done
+#12 exporting manifest list sha256:82c7770d6b32125eef4a142094affe3fb95cf817dd1a4996437ff8f51e97acb2
+#12 exporting manifest list sha256:82c7770d6b32125eef4a142094affe3fb95cf817dd1a4996437ff8f51e97acb2 0.0s done
+#12 naming to docker.io/library/nimbus-local:latest done
+#12 unpacking to docker.io/library/nimbus-local:latest 0.0s done
+#12 DONE 0.2s
+
+#13 [agent] exporting to image
+#13 exporting layers done
+#13 exporting manifest sha256:b461d1e1100ac78153993a3f7aa7b70a50d1a60c43c8d799afb8403cc59f822a done
+#13 exporting config sha256:c20fe5440679ea3f5210bfe9d9abc8a16b631b78f435a5cdb69e0d61933984ca done
+#13 exporting attestation manifest sha256:bf6f4ef094563c2429a9f60e4b97acb973d3ffedaa3457016b101c8917296839 0.1s done
+#13 exporting manifest list sha256:317c531b225b2266940a779fb6dc91288e164ccea6ed08608cde1196edf6cdef 0.1s done
+#13 naming to docker.io/library/nimbus-local:latest 0.0s done
+#13 unpacking to docker.io/library/nimbus-local:latest 0.0s done
+#13 DONE 0.2s
+
+#14 [agent] resolving provenance for metadata file
+#14 DONE 0.0s
+
+#15 [domain] resolving provenance for metadata file
+#15 DONE 0.0s
+ Image nimbus-local Built 
+ Image nimbus-local Built 
+ Network nimbuscheck_default Creating 
+ Network nimbuscheck_default Creating 
+ Network nimbuscheck_default Created 
+ Network nimbuscheck_default Created 
+ Container nimbuscheck-db-1 Creating 
+ Container nimbuscheck-db-1 Created 
+ Container nimbuscheck-domain-1 Creating 
+ Container nimbuscheck-domain-1 Created 
+ Container nimbuscheck-agent-1 Creating 
+ Container nimbuscheck-agent-1 Created 
+ Container nimbuscheck-db-1 Starting 
+ Container nimbuscheck-db-1 Started 
+ Container nimbuscheck-db-1 Waiting 
+ Container nimbuscheck-db-1 Healthy 
+ Container nimbuscheck-domain-1 Starting 
+ Container nimbuscheck-domain-1 Started 
+ Container nimbuscheck-domain-1 Waiting 
+ Container nimbuscheck-domain-1 Healthy 
+ Container nimbuscheck-agent-1 Starting 
+ Container nimbuscheck-agent-1 Started 
+ Container nimbuscheck-db-1 Waiting 
+ Container nimbuscheck-domain-1 Waiting 
+ Container nimbuscheck-agent-1 Waiting 
+ Container nimbuscheck-domain-1 Healthy 
+ Container nimbuscheck-db-1 Healthy 
+ Container nimbuscheck-agent-1 Healthy 
+...RECOVERY {"id": "0c2fb43c-4b54-42bf-9471-041ff94f3ddd", "state": "ok", "trace": {"model": "mock", "tools": [{"tool": "create_ticket", "status": 504}, {"tool": "create_ticket", "status": 200}], "sources": [], "version": "4dd2312303e37c67", "first_ms": null, "proposal": "fe2a9a3e-c7cf-4413-99d7-120acd88031f", "total_ms": 63.94, "ticket_id": "Tfe2a9a3ec7cf441399d7120acd88031f"}}
+......
+9 passed in 2.31s
+ Container nimbuscheck-agent-1 Stopping 
+ Container nimbuscheck-agent-1 Stopped 
+ Container nimbuscheck-agent-1 Removing 
+ Container nimbuscheck-agent-1 Removed 
+ Container nimbuscheck-domain-1 Stopping 
+ Container nimbuscheck-domain-1 Stopped 
+ Container nimbuscheck-domain-1 Removing 
+ Container nimbuscheck-domain-1 Removed 
+ Container nimbuscheck-db-1 Stopping 
+ Container nimbuscheck-db-1 Stopped 
+ Container nimbuscheck-db-1 Removing 
+ Container nimbuscheck-db-1 Removed 
+ Network nimbuscheck_default Removing 
+ Network nimbuscheck_default Removed 

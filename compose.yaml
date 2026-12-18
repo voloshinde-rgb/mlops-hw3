@@ -1,0 +1,56 @@
+x-app: &app
+  build: .
+  image: nimbus-local
+  env_file: .env
+  environment:
+    MODE: ${MODE:-real}
+    NO_PROXY: "ollama,localhost,127.0.0.1,domain,host.docker.internal"
+    OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+  extra_hosts: ["host.docker.internal:host-gateway"]
+services:
+  ollama:
+    profiles: ["gpu"]
+    image: ollama/ollama:0.11.10
+    gpus: all
+    volumes: ["models:/root/.ollama"]
+    environment:
+      OLLAMA_NUM_PARALLEL: "1"
+    healthcheck:
+      test: ["CMD", "ollama", "list"]
+      interval: 3s
+      timeout: 5s
+      retries: 40
+  db:
+    image: pgvector/pgvector:0.8.0-pg16
+    environment:
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?run setup}
+    volumes: ["store:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL","pg_isready -U postgres"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  domain:
+    <<: *app
+    depends_on:
+      db: {condition: service_healthy}
+    command: uvicorn domain:app --host 0.0.0.0 --port 8001
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8001/health')"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  agent:
+    <<: *app
+    depends_on:
+      domain: {condition: service_healthy}
+    ports: ["127.0.0.1:${PORT:-8000}:8000"]
+    command: uvicorn agent:app --host 0.0.0.0 --port 8000
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 3s
+      timeout: 5s
+      retries: 60
+volumes:
+  models:
+  store:

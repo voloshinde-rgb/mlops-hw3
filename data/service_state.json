@@ -1,0 +1,6 @@
+{
+  "users":{"alice":"north","bob":"south"},
+  "accounts":{"north":"Team","south":"Basic"},
+  "status":{"north":{"upload":"operational","sync":"degraded","search":"operational"},"south":{"upload":"degraded","sync":"operational","search":"operational"}},
+  "tickets":[{"id":"T100","owner":"alice","body":"Ошибка синхронизации"},{"id":"T200","owner":"bob","body":"Ошибка поиска"}]
+}

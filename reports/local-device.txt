@@ -1,0 +1,2 @@
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 2050, 595.99.02, 4096 MiB
