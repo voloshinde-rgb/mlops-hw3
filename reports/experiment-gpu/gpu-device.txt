@@ -1,0 +1,7 @@
+nimbuslab409112 9bdc9f18e5cb
+name, driver_version, memory.total [MiB]
+NVIDIA GeForce RTX 2050, 595.99.02, 4096 MiB
+ollama version is 0.11.10
+NAME                              ID              SIZE      MODIFIED           
+paraphrase-multilingual:latest    ba13c2e06707    562 MB    16 seconds ago        
+qwen3:1.7b                        8f68893c685c    1.4 GB    About a minute ago    

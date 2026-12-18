@@ -1,20 +1,23 @@
-Чат поддержки на русском языке. Агент выбирает действия через JSON Schema, ищет фрагменты документов и выдаёт текст через SSE. Для демонстрации используется локальная Qwen3 1.7B без режима размышлений и платных API.
+Чат поддержки на русском языке. Агент выбирает действия через JSON Schema, ищет фрагменты документов и выдаёт текст через SSE. 
 
 ## Сравнение двух версий
 
-[План](experiments/PLAN.md) · [Отчёт](reports/REPORT.md) · [Замеры](reports/experiment/)
+[План](experiments/PLAN.md) · [Отчёт](reports/REPORT.md) · [Замеры на CPU](reports/experiment/) · [Замеры на RTX 2050](reports/experiment-gpu/)
 
-Пересчитать результат из сохранённых трасс можно без Docker, нужен Python 3.10+.
+Пересчитать результат из сохранённых трасс:
 
 ```bash
 python3 experiments/score.py reports/experiment
+python3 experiments/score.py reports/experiment-gpu
 ```
 
-Для нового прогона на RTX 2050 с NVIDIA Container Toolkit выполните
+Для нового прогона на RTX 2050 с NVIDIA Container Toolkit:
 
 ```bash
-bash experiments/run.sh gpu
+bash experiments/run.sh gpu all runs/rtx2050-01
 ```
+
+Для повторного запуска укажите новый каталог. Скрипт сохраняет трассы и сводку. Чтобы проверить размещение моделей, выполните `ollama ps` и `nvidia-smi` в контейнере Ollama проекта `nimbuslab…` во время генерации.
 
 Вариант с Ollama на хосте, доступным из Docker по адресу `OLLAMA_URL`, например `http://host.docker.internal:11434`
 
@@ -42,7 +45,7 @@ bash experiments/run.sh host
 
 ## Ubuntu и NVIDIA RTX 2050
 
-Нужны Docker Engine, Compose с поддержкой gpus, NVIDIA Container Toolkit и Python 3.10+.
+Нужны Docker Engine, Compose с поддержкой gpus, NVIDIA Container Toolkit и Python 3.10+
 
 ```bash
 bash gpu.sh

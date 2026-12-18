@@ -1,0 +1,216 @@
+2026-12-18T12:31:31+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:32+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:33+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:35+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:36+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:37+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:38+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:39+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:40+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:42+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:43+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:44+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:45+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:46+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:47+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:49+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:50+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:51+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:52+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:53+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:55+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:56+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:57+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:31:58+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:31:59+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:00+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:02+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:03+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:04+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:05+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:06+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:07+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:09+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:10+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:11+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:12+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:13+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:15+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:16+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:17+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:18+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:19+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:20+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:22+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:23+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:24+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:25+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:26+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:28+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:29+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:30+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:31+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+2026-12-18T12:32:32+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    
+2026-12-18T12:32:33+00:00
+NAME                              ID              SIZE      PROCESSOR    CONTEXT    UNTIL              
+qwen3:1.7b                        8f68893c685c    2.3 GB    100% GPU     4096       4 minutes from now    
+paraphrase-multilingual:latest    ba13c2e06707    568 MB    100% CPU     128        4 minutes from now    

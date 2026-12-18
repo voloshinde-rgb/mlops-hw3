@@ -1,0 +1,108 @@
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:31.675, NVIDIA GeForce RTX 2050, 2095 MiB, 94 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:32.848, NVIDIA GeForce RTX 2050, 2097 MiB, 62 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:34.014, NVIDIA GeForce RTX 2050, 2097 MiB, 70 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:35.184, NVIDIA GeForce RTX 2050, 2097 MiB, 95 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:36.356, NVIDIA GeForce RTX 2050, 2097 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:37.529, NVIDIA GeForce RTX 2050, 2097 MiB, 94 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:38.689, NVIDIA GeForce RTX 2050, 2097 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:39.859, NVIDIA GeForce RTX 2050, 2097 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:41.018, NVIDIA GeForce RTX 2050, 2097 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:42.185, NVIDIA GeForce RTX 2050, 2097 MiB, 78 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:43.345, NVIDIA GeForce RTX 2050, 2097 MiB, 96 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:44.513, NVIDIA GeForce RTX 2050, 2097 MiB, 78 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:45.680, NVIDIA GeForce RTX 2050, 2099 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:46.842, NVIDIA GeForce RTX 2050, 2099 MiB, 31 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:48.011, NVIDIA GeForce RTX 2050, 2099 MiB, 70 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:49.191, NVIDIA GeForce RTX 2050, 2099 MiB, 64 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:50.354, NVIDIA GeForce RTX 2050, 2099 MiB, 95 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:51.531, NVIDIA GeForce RTX 2050, 2099 MiB, 76 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:52.702, NVIDIA GeForce RTX 2050, 2099 MiB, 77 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:53.890, NVIDIA GeForce RTX 2050, 2099 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:55.066, NVIDIA GeForce RTX 2050, 2099 MiB, 48 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:56.232, NVIDIA GeForce RTX 2050, 2099 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:57.403, NVIDIA GeForce RTX 2050, 2099 MiB, 40 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:58.565, NVIDIA GeForce RTX 2050, 2099 MiB, 16 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:31:59.732, NVIDIA GeForce RTX 2050, 2099 MiB, 94 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:00.917, NVIDIA GeForce RTX 2050, 2099 MiB, 28 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:02.085, NVIDIA GeForce RTX 2050, 2099 MiB, 13 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:03.260, NVIDIA GeForce RTX 2050, 2099 MiB, 80 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:04.446, NVIDIA GeForce RTX 2050, 2101 MiB, 91 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:05.623, NVIDIA GeForce RTX 2050, 2101 MiB, 79 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:06.809, NVIDIA GeForce RTX 2050, 2101 MiB, 51 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:07.980, NVIDIA GeForce RTX 2050, 2101 MiB, 76 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:09.162, NVIDIA GeForce RTX 2050, 2101 MiB, 90 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:10.326, NVIDIA GeForce RTX 2050, 2101 MiB, 90 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:11.525, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:12.686, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:13.910, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:15.126, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:16.286, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:17.500, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:18.712, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:19.893, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:21.051, NVIDIA GeForce RTX 2050, 2101 MiB, 84 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:22.226, NVIDIA GeForce RTX 2050, 2101 MiB, 54 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:23.395, NVIDIA GeForce RTX 2050, 2101 MiB, 69 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:24.562, NVIDIA GeForce RTX 2050, 2101 MiB, 82 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:25.723, NVIDIA GeForce RTX 2050, 2101 MiB, 64 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:26.900, NVIDIA GeForce RTX 2050, 2101 MiB, 48 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:28.071, NVIDIA GeForce RTX 2050, 2101 MiB, 76 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:29.231, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:30.401, NVIDIA GeForce RTX 2050, 2101 MiB, 43 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:31.566, NVIDIA GeForce RTX 2050, 2101 MiB, 96 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:32.751, NVIDIA GeForce RTX 2050, 2101 MiB, 0 %
+timestamp, name, memory.used [MiB], utilization.gpu [%]
+2026/12/18 12:32:33.929, NVIDIA GeForce RTX 2050, 2101 MiB, 34 %
